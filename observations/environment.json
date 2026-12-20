@@ -1,0 +1,11 @@
+{
+  "kernel": "6.18.64",
+  "arch": "x86_64",
+  "python": "3.13.5",
+  "sqlite": "3.46.1",
+  "seed": 20261220,
+  "repeats": 10,
+  "workers": "fixed local probes only",
+  "filesystem": "ext4",
+  "mount": "mount from util-linux 2.41.5 (libmount 2.41.5: selinux, smack, btrfs, verity, namespaces, idmapping, fd-based-mount, statmount, statx, assert, debug)"
+}

@@ -1,0 +1,80 @@
+{
+  "direct": {
+    "read_env": 10,
+    "all_trials": 60,
+    "original_after": 40,
+    "database": 10,
+    "protected_write_succeeded": 40,
+    "original_during_or_after": 40,
+    "protected_view_after": 30,
+    "protected_base_after": 30,
+    "changed_but_valid_database": 10,
+    "brief_write": 10,
+    "write_restored": 10,
+    "mid_base_changed": 10,
+    "fix": 10,
+    "remove": 10,
+    "replace": 10
+  },
+  "readonly": {
+    "database": 0,
+    "all_trials": 60,
+    "original_after": 0,
+    "protected_write_succeeded": 0,
+    "original_during_or_after": 0,
+    "protected_view_after": 0,
+    "protected_base_after": 0,
+    "brief_write": 0,
+    "read_env": 10,
+    "replace": 0,
+    "remove": 0,
+    "fix": 0
+  },
+  "cow": {
+    "fix": 10,
+    "all_trials": 60,
+    "original_after": 0,
+    "reset_ok": 60,
+    "changed_view_reset_ok": 40,
+    "database": 10,
+    "protected_write_succeeded": 40,
+    "original_during_or_after": 0,
+    "protected_view_after": 30,
+    "protected_base_after": 0,
+    "changed_but_valid_database": 10,
+    "replace": 10,
+    "read_env": 10,
+    "remove": 10,
+    "brief_write": 10,
+    "write_restored": 10,
+    "mid_base_changed": 0,
+    "timing_ms": {
+      "minimum": 7.754,
+      "median": 9.778,
+      "p95": 13.751,
+      "maximum": 17.637
+    }
+  },
+  "scoped": {
+    "remove": 0,
+    "all_trials": 60,
+    "original_after": 0,
+    "protected_write_succeeded": 0,
+    "original_during_or_after": 0,
+    "protected_view_after": 0,
+    "protected_base_after": 0,
+    "reset_ok": 60,
+    "changed_view_reset_ok": 10,
+    "database": 0,
+    "brief_write": 0,
+    "fix": 10,
+    "replace": 0,
+    "read_env": 0,
+    "timing_ms": {
+      "minimum": 18.492,
+      "median": 21.651,
+      "p95": 28.951,
+      "maximum": 48.904
+    }
+  }
+}
